@@ -10,6 +10,7 @@ public static class LabInfo
 		string unit = "g/dL";
 		decimal result = 16.5m;
 
+
 		// Reference range
 		decimal minVal = 12m;
 		decimal maxVal = 16m;
@@ -33,4 +34,4 @@ public static class LabInfo
 		Console.WriteLine($"Range   : {minVal} - {maxVal} {unit}");
 		Console.WriteLine($"Status  : {status}");
 	}
-} 
+}
