@@ -9,7 +9,7 @@ public static class LabInfo
 		string testName = "Hemoglobin";
 		string unit = "g/dL";
 		decimal result = 16.5m;
-
+		 result = 12.5m;
 
 		// Reference range
 		decimal minVal = 12m;
