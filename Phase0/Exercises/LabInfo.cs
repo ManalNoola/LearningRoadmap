@@ -9,8 +9,7 @@ public static class LabInfo
 		string testName = "Hemoglobin";
 		string unit = "g/dL";
 		decimal result = 16.5m;
-		 result = 12.5m;
- result = 12.5m; // to check diff between merge and rebease
+
 		// Reference range
 		decimal minVal = 12m;
 		decimal maxVal = 16m;
