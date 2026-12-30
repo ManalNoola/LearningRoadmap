@@ -2,16 +2,28 @@
 {
 	public static void Run()
 	{
-		// My first lab program
+		//Header
 		Console.WriteLine("=================================================================");
 
 		Console.Write("                    CITY LAB - SAMPLE");
 		Console.WriteLine("");
 		Console.WriteLine("=================================================================");
-		Console.WriteLine("Patient : Manal Mostafa");
-		Console.WriteLine("Test    : Hemoglobin");
-		Console.WriteLine("Sample  : S-1001 ");
-		Console.WriteLine("Status  : Received");
-		Console.Write("=================================================================");
+		// PAtient and sampleinfo
+		Console.Write("Patient : ");
+		Console.WriteLine("Manal Mostafa");
+
+
+		Console.Write("Test : ");
+		Console.WriteLine("Hemoglobin");
+
+		Console.Write("Sample : ");
+		Console.WriteLine("S-1001");
+
+		Console.Write("Status : ");
+		Console.WriteLine("Received");
+
+
+		//Footer
+		Console.WriteLine("=================================================================");
 	}
 }
