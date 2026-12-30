@@ -1,5 +1,4 @@
-﻿using Phase1.Exercises;
-
+﻿
 Console.WriteLine("=== Phase 1 · Week 1 ===");
 Console.WriteLine("1) Day01Basics");
 Console.Write("Choose: ");
