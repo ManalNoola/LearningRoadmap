@@ -8,6 +8,8 @@
 		string testName = "Glucose";
 		decimal result = 95.5m;
 		string unit = "mg/dL";
+		const decimal MinGlucose = 70m;
+		const decimal MaxGlucose = 100m;
 		bool urgernt = false;
 		DateTime collectionDateTime = DateTime.Now;
 
@@ -21,15 +23,19 @@
 		Console.WriteLine($"Patient  : {patientName}");
 		Console.WriteLine($"Age      : {age}");
 		if (gender == 'F')
+		{
 			Console.WriteLine("Gender    : Female");
+		}
 		else if (gender == 'M')
+		{
 			Console.WriteLine("Gender    : Male");
+		}
 		Console.WriteLine($"Test     : {testName}");
 
 		Console.WriteLine($"Result   : {result} {unit}");
+		Console.WriteLine($"Range    : {MinGlucose} - {MaxGlucose} {unit}");
 
-
-		Console.WriteLine($"ColleactionDate:{collectionDateTime} ");
+		Console.WriteLine($"Collected:{collectionDateTime} ");
 		if (urgernt)
 			Console.WriteLine("Urgent !!!!!!!");
 
