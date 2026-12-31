@@ -3,6 +3,7 @@ Console.WriteLine("=== Phase 1 · Week 1 ===");
 Console.WriteLine("1) Day01Basics");
 Console.WriteLine("2) Day02Variables");
 Console.WriteLine("3) Day03Operators");
+Console.WriteLine("4) Day04InputOutput");
 Console.Write("Choose: ");
 
 string? choice = Console.ReadLine();
@@ -17,6 +18,9 @@ switch (choice)
 		break;
 	case "3":
 		Day03Operators.Run();
+		break;
+	case "4":
+		Day04InputOutput.Run();
 		break;
 	default:
 		Console.WriteLine("Unknown choice");
