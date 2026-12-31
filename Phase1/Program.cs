@@ -26,6 +26,9 @@ switch (choice)
 	case "5":
 		Day05ResultEntry.Run();
 		break;
+	case "6":
+		Day06IfElse.Run();
+		break;
 	default:
 		Console.WriteLine("Unknown choice");
 		break;

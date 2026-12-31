@@ -32,7 +32,7 @@
 		Console.WriteLine($"Test Name    : {testName}");
 		Console.WriteLine($"Age          : {age}");
 		Console.WriteLine($"Result       : {result:F2}");
-		Console.WriteLine($"RegisterTime : {DateTime.Now:yyyy-MM--dd HH:mm}");
+		Console.WriteLine($"RegisterTime : {DateTime.Now:yyyy-MM-dd HH:mm}");
 	}
 }
 
