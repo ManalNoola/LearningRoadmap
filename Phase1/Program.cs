@@ -5,6 +5,8 @@ Console.WriteLine("2) Day02Variables");
 Console.WriteLine("3) Day03Operators");
 Console.WriteLine("4) Day04InputOutput");
 Console.WriteLine("5) Day05ResultEntry");
+Console.WriteLine("6) Day06IfElse");
+Console.WriteLine("7) Day07Switch");
 Console.Write("Choose: ");
 
 string? choice = Console.ReadLine();
@@ -28,6 +30,9 @@ switch (choice)
 		break;
 	case "6":
 		Day06IfElse.Run();
+		break;
+	case "7":
+		Day07Switch.Run();
 		break;
 	default:
 		Console.WriteLine("Unknown choice");
