@@ -1,6 +1,6 @@
 ﻿internal class Day03Operators
 {
-	internal static void Run()
+	public static void Run()
 	{
 		Console.WriteLine(17 / 5);
 		Console.WriteLine(17 % 5);
