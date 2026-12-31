@@ -35,7 +35,7 @@
 		Console.WriteLine($"Result   : {result} {unit}");
 		Console.WriteLine($"Range    : {MinGlucose} - {MaxGlucose} {unit}");
 
-		Console.WriteLine($"Collected:{collectionDateTime}");
+		Console.WriteLine($"Collected: {collectionDateTime}");
 		if (isUrgent)
 		{
 			Console.WriteLine("Urgent !!!!!!!");

@@ -5,8 +5,7 @@
 		//Header
 		Console.WriteLine("=================================================================");
 
-		Console.Write("                    CITY LAB - SAMPLE");
-		Console.WriteLine("");
+		Console.WriteLine("                    CITY LAB - SAMPLE");
 		Console.WriteLine("=================================================================");
 		// PAtient and sampleinfo
 		Console.Write("Patient : ");
