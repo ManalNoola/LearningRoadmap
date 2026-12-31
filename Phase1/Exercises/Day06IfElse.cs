@@ -45,17 +45,10 @@
 
 		Console.Write("Enter Gender (F/M)):");
 		string? genderCode = Console.ReadLine();
-		string? gender;
-		if (genderCode == "F")
-		{
-			gender = "Female";
-		}
-		else
-		{
-			gender = "Male";
-		}
-		string gender2 = genderCode == "F" ? "Female" : "Male";
-		Console.WriteLine($"Gender : {gender2} ");
+
+
+		string gender = genderCode == "F" ? "Female" : "Male";
+		Console.WriteLine($"Gender : {gender} ");
 
 	}
 }
