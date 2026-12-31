@@ -10,7 +10,7 @@
 		string unit = "mg/dL";
 		const decimal MinGlucose = 70m;
 		const decimal MaxGlucose = 100m;
-		bool urgernt = false;
+		bool isUrgent = false;
 		DateTime collectionDateTime = DateTime.Now;
 
 
@@ -35,9 +35,11 @@
 		Console.WriteLine($"Result   : {result} {unit}");
 		Console.WriteLine($"Range    : {MinGlucose} - {MaxGlucose} {unit}");
 
-		Console.WriteLine($"Collected:{collectionDateTime} ");
-		if (urgernt)
+		Console.WriteLine($"Collected:{collectionDateTime}");
+		if (isUrgent)
+		{
 			Console.WriteLine("Urgent !!!!!!!");
+		}
 
 
 		//Footer
